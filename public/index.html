@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Restaurant Management</h1>
+    <p>Manage menu, orders, table reservations, inventory, and reports.</p>
+  </header>
+
+  <main>
+    <section id="menu-section">
+      <h2>Menu</h2>
+      <div id="menu-list" class="grid"></div>
+      <button id="refresh-menu">Refresh Menu</button>
+    </section>
+
+    <section id="order-section">
+      <h2>Order Cart</h2>
+      <div id="cart-items"></div>
+      <div class="form-row">
+        <label>Table ID:</label>
+        <input id="order-table" type="number" min="1" placeholder="Table ID" />
+      </div>
+      <button id="submit-order">Submit Order</button>
+      <div id="order-result" class="result"></div>
+    </section>
+
+    <section id="reservation-section">
+      <h2>Reserve Table</h2>
+      <div class="form-row">
+        <label>Name:</label>
+        <input id="reservation-name" type="text" placeholder="Customer name" />
+      </div>
+      <div class="form-row">
+        <label>Guests:</label>
+        <input id="reservation-guests" type="number" min="1" value="2" />
+      </div>
+      <div class="form-row">
+        <label>Date/Time:</label>
+        <input id="reservation-datetime" type="datetime-local" />
+      </div>
+      <button id="reserve-table">Reserve Table</button>
+      <div id="reservation-result" class="result"></div>
+    </section>
+
+    <section id="report-section">
+      <h2>Quick Reports</h2>
+      <button id="refresh-reports">Refresh Reports</button>
+      <div id="dashboard-cards" class="grid cards"></div>
+      <div id="stock-alerts"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
